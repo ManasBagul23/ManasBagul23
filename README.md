@@ -44,7 +44,7 @@ I build backend services, contribute fixes to C and C++ projects, and deploy ML 
 - **OpenPrinting** · 101 merged PRs in my résumé snapshot across five upstream repositories. Worked on reliability and memory-safety fixes in the Linux printing stack. [Browse merged PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AManasBagul23+org%3AOpenPrinting) · [Read the cups-filters divide-by-zero fix](https://github.com/OpenPrinting/cups-filters/pull/732).
 - **OpenMS** · 40 merged PRs in my résumé snapshot. Fixed correctness and memory-safety defects in scientific C++ code, using regression tests and AddressSanitizer for selected fixes. [Browse merged PRs](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AManasBagul23+org%3AOpenMS) · [Read the ROC AUC fix](https://github.com/OpenMS/OpenMS/pull/10956).
 
-I reproduce issues before making a fix and write red/green regression tests when practical. Earlier open-source work includes [Rizin](https://github.com/rizinorg/rizin), [SU2](https://github.com/su2code/SU2), [DBpedia](https://github.com/dbpedia), [Scicookie](https://github.com/scistitch/scicookie), and [PictoPy](https://github.com/AOSSIE-Org/PictoPy).
+I reproduce issues before making a fix and write red/green regression tests when practical.
 
 ## Experience
 
