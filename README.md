@@ -49,7 +49,7 @@ I reproduce issues before making a fix and write red/green regression tests when
 ## Experience
 
 - **pi-labs.ai · AI Intern (former)** (from Jun 2026) · Integrated deep learning models into containerized inference services and improved APIs, model validation, and regression testing. 63 pull requests opened across four repositories, 39 merged.
-- **Canspirit Artificial Intelligence · Software Engineering Intern** (Jul 2025 – Jan 2026) · Built Python and JavaScript backend services, automated data pipelines, and integrated third-party REST APIs.
+- **Canspirit Artificial Intelligence · Software Engineering Intern (former)** (Jul 2025 – Jan 2026) · Built Python and JavaScript backend services, automated data pipelines, and integrated third-party REST APIs.
 - **Vishwakarma Institute of Technology, Pune · B.Tech in Computer Engineering (AI & ML)** · 9.09/10 CGPA. Expected graduation in July 2027.
 
 **Software:** C, C++, Python, TypeScript, Django, FastAPI, React, GraphQL, PostgreSQL, Redis, Docker, Linux  
