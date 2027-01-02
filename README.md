@@ -48,16 +48,18 @@ I reproduce issues before making a fix and write red/green regression tests when
 
 ## Experience
 
-- **pi-labs.ai · AI Intern** · Integrated deep learning models into containerized inference services and improved APIs, model validation, and regression testing. My résumé records 39 merged PRs across four repositories.
-- **Canspirit Artificial Intelligence · Software Engineering Intern** · Built Python and JavaScript backend services, automated data pipelines, and integrated third-party REST APIs.
+- **pi-labs.ai · AI Intern** (Jun 2026 – present) · Integrated deep learning models into containerized inference services and improved APIs, model validation, and regression testing. 63 pull requests opened across four repositories, 39 merged.
+- **Canspirit Artificial Intelligence · Software Engineering Intern** (Jul 2025 – Jan 2026) · Built Python and JavaScript backend services, automated data pipelines, and integrated third-party REST APIs.
 - **Vishwakarma Institute of Technology, Pune · B.Tech in Computer Engineering (AI & ML)** · 9.09/10 CGPA. Expected graduation in July 2027.
 
 **Software:** C, C++, Python, TypeScript, Django, FastAPI, React, GraphQL, PostgreSQL, Redis, Docker, Linux  
-**AI/ML:** PyTorch, OpenCV, YOLOv8, ONNX, NVIDIA Triton, CNNs, GNNs, LLM orchestration, ChromaDB
+**AI/ML:** PyTorch, TensorFlow, OpenCV, YOLOv8, ONNX, NVIDIA Triton, CNNs, GNNs, Transformers, LLM orchestration (LangChain, CrewAI), RAG, ChromaDB, FAISS
+
+Outside of work, I'm Event Coordinator for the SDP Club, Project Unit Secretary for the ICON Club, and a developer member of the Google Developer Student Club at VIT Pune.
 
 ## Research
 
-My work spans computer vision, traffic systems, and generative AI. Selected publications include [CNN-based document verification](https://doi.org/10.1007/978-3-032-10664-3_2), [smart traffic management](https://doi.org/10.1109/ASIANCON66527.2025.11281127), and [generative AI storytelling](https://doi.org/10.1007/978-3-032-23577-0_13). [See the full publication list on Google Scholar](https://scholar.google.com/citations?hl=en&user=iikY890AAAAJ).
+My work spans computer vision, traffic systems, and generative AI — five papers so far, in IEEE and Springer venues. Selected ones: [CNN-based document verification](https://doi.org/10.1007/978-3-032-10664-3_2), [smart traffic management](https://doi.org/10.1109/ASIANCON66527.2025.11281127), [generative AI storytelling](https://doi.org/10.1007/978-3-032-23577-0_13), a machine-learning traffic-signal system (IEEE GCAT 2024), and a GAN-based deepfake facial reconstruction paper (IEEE I2IITCON 2026). [See the full publication list on Google Scholar](https://scholar.google.com/citations?hl=en&user=iikY890AAAAJ).
 
 ## Competition results
 
